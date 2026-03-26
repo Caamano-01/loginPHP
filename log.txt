@@ -1,0 +1,4 @@
+[2026-03-26 20:24:52] LOGIN SUCESSO: Usuário teste@email.com acessou o sistema.
+2026-03-26 20:24:56 LOGOUT: teste@email.com
+[2026-03-26 20:25:23] LOGIN SUCESSO: Usuário teste@email.com acessou o sistema.
+2026-03-26 20:25:27 LOGOUT: teste@email.com
